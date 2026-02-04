@@ -27,3 +27,10 @@
   - [Packages](Reference-Packages)
   - [Versioning](Reference-Versioning)
   - [Conventions](Reference-Conventions)
+  - Primitives
+    - [Overview](Reference-Primitives-Overview)
+    - Types
+      - [Asset](Reference-Primitives-Types-Asset)
+      - [Symbol](Reference-Primitives-Types-Symbol)
+      - [Exchange](Reference-Primitives-Types-Exchange)
+      - [Side](Reference-Primitives-Types-Side)

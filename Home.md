@@ -31,6 +31,7 @@ This wiki documents `crypto-core`: architecture, connectors, trading models, sto
   - [Packages](Reference-Packages)
   - [Versioning](Reference-Versioning)
   - [Conventions](Reference-Conventions)
+  - [Primitives](Reference-Primitives-Overview)
 
 ## Conventions
 
